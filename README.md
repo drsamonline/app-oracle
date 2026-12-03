@@ -1,5 +1,11 @@
 # Oracle
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-oracle — A compliment built from one real detail you supply, and a myth invented from what a photograph actually shows." width="100%">
+</p>
+<!-- visual:end -->
+
 Two small things, both built only from what you actually give it: a **compliment** around one
 real detail you noticed, and a **myth** invented from what a photograph actually shows.
 
