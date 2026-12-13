@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-oracle — A compliment built from one real detail you supply, and a myth invented from what a photograph actually shows." width="100%">
+  <img src="assets/readme/card.svg" alt="app-oracle: A compliment built from one real detail you supply, and a myth invented from what a photograph actually shows." width="100%">
 </p>
 <!-- visual:end -->
 
