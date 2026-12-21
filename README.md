@@ -87,3 +87,10 @@ replacing a corrupt kept list with an empty one (2) each turned the suite red; r
 **Face detection everywhere.** `FaceDetector` is a Chromium API. A shipped model would be the
 honest way to cover other browsers; it is not in this v1, and the app says so at the point where
 it matters instead of hiding it.
+
+## Tests
+
+```
+node test-node.js
+141 passed, 0 failed
+```
